@@ -1,6 +1,6 @@
 # 👁️ EYE FOR AI — AI System for Detecting Manipulated and Fake Images
 
-Final Year Project (BSCS/BSAI/BSSE/BSCY). You upload an image and the system:
+You upload an image and the system:
 
 1. tells you whether it is **real** (a photo or artwork not made by AI), **AI-generated / manipulated**, or **uncertain**,
 2. reports **how likely it is AI**, as a percentage with a meter (e.g. *96% AI*),
